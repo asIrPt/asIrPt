@@ -11,7 +11,7 @@
 ## 其他仓库
 
 - **[human-hear](https://github.com/asIrPt/human-hear)** — 一句话有没有别的意思？用规则、语气和可选的 LLM 给提示卡，只给线索，不下定论。
-- **[handao](https://github.com/asIrPt/handao)** — 2048、《出走》、坦克之类的小游戏合集。
+- **[handao](https://github.com/asIrPt/handao)** — 坦克尖兵、2048、《出走》等小游戏合集，点开就能玩。
 - **[mc-bot](https://github.com/asIrPt/mc-bot)** — 把 Minecraft 聊天和 AI 会话接起来的桥。
 
 ## 正在折腾
@@ -20,4 +20,4 @@ Minecraft 中国版基岩版行为包：想做一个能摆试剂、交互试剂�
 
 ---
 
- *I build tools that turn sound into structured data for AI agents — and occasionally make games.*
+*I build tools that turn sound into structured data for AI agents — and occasionally make games.*
