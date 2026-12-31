@@ -20,4 +20,4 @@ Minecraft 中国版基岩版行为包：想做一个能摆试剂、交互试剂�
 
 ---
 
- I build tools that turn sound into structured data for AI agents — and occasionally make games.*
+ *I build tools that turn sound into structured data for AI agents — and occasionally make games.*
